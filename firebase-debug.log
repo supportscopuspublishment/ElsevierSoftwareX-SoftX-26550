@@ -1,0 +1,304 @@
+[debug] [2026-04-16T23:00:04.360Z] ----------------------------------------------------------------------
+[debug] [2026-04-16T23:00:04.362Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\sagar\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js deploy --only hosting --project smart-traffics-management
+[debug] [2026-04-16T23:00:04.363Z] CLI Version:   15.15.0
+[debug] [2026-04-16T23:00:04.363Z] Platform:      win32
+[debug] [2026-04-16T23:00:04.363Z] Node Version:  v24.15.0
+[debug] [2026-04-16T23:00:04.363Z] Time:          Fri Apr 17 2026 04:30:04 GMT+0530 (India Standard Time)
+[debug] [2026-04-16T23:00:04.364Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-04-16T23:00:10.445Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-04-16T23:00:10.447Z] > authorizing via signed-in user (ekhandevarsha361@gmail.com)
+[debug] [2026-04-16T23:00:10.448Z] [iam] checking project smart-traffics-management for permissions ["firebase.projects.get","firebasehosting.sites.update"]
+[debug] [2026-04-16T23:00:10.452Z] Checked if tokens are valid: true, expires at: 1776383193232
+[debug] [2026-04-16T23:00:10.453Z] Checked if tokens are valid: true, expires at: 1776383193232
+[debug] [2026-04-16T23:00:10.458Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/smart-traffics-management:testIamPermissions [none]
+[debug] [2026-04-16T23:00:10.458Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/smart-traffics-management:testIamPermissions  x-goog-user-project=smart-traffics-management
+[debug] [2026-04-16T23:00:10.459Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/smart-traffics-management:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2026-04-16T23:00:12.250Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/smart-traffics-management:testIamPermissions 200
+[debug] [2026-04-16T23:00:12.250Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/smart-traffics-management:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2026-04-16T23:00:12.252Z] Checked if tokens are valid: true, expires at: 1776383193232
+[debug] [2026-04-16T23:00:12.252Z] Checked if tokens are valid: true, expires at: 1776383193232
+[debug] [2026-04-16T23:00:12.254Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/smart-traffics-management [none]
+[debug] [2026-04-16T23:00:13.017Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/smart-traffics-management 200
+[debug] [2026-04-16T23:00:13.018Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/smart-traffics-management {"projectId":"smart-traffics-management","projectNumber":"153738498727","displayName":"TrafficManagement","name":"projects/smart-traffics-management","resources":{"hostingSite":"smart-traffics-management"},"state":"ACTIVE","etag":"1_368171f5-e44b-47db-bf32-6139017d4cde"}
+[info] 
+[info] === Deploying to 'smart-traffics-management'...
+[info] 
+[info] i  deploying hosting 
+[debug] [2026-04-16T23:00:13.025Z] Checked if tokens are valid: true, expires at: 1776383193232
+[debug] [2026-04-16T23:00:13.025Z] Checked if tokens are valid: true, expires at: 1776383193232
+[debug] [2026-04-16T23:00:13.025Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/smart-traffics-management/versions [none]
+[debug] [2026-04-16T23:00:13.025Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/smart-traffics-management/versions {"status":"CREATED","labels":{"deployment-tool":"cli-firebase"}}
+[debug] [2026-04-16T23:00:14.666Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/smart-traffics-management/versions 200
+[debug] [2026-04-16T23:00:14.678Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/smart-traffics-management/versions {"name":"projects/153738498727/sites/smart-traffics-management/versions/685ddbb2a9505672","status":"CREATED","config":{},"labels":{"deployment-tool":"cli-firebase"}}
+[info] i  hosting[smart-traffics-management]: beginning deploy... 
+[info] i  hosting[smart-traffics-management]: found 14 files in dist 
+[debug] [2026-04-16T23:00:14.737Z] [hosting] uploading with 200 concurrency
+[debug] [2026-04-16T23:00:14.795Z] Checked if tokens are valid: true, expires at: 1776383193232
+[debug] [2026-04-16T23:00:14.796Z] Checked if tokens are valid: true, expires at: 1776383193232
+[debug] [2026-04-16T23:00:14.798Z] [hosting] hash cache [ZGlzdA] stored for 14 files
+[debug] [2026-04-16T23:00:14.800Z] [hosting][hash queue][FINAL] {"max":41,"min":8,"avg":22,"active":0,"complete":14,"success":14,"errored":0,"retried":0,"total":14,"elapsed":56}
+[debug] [2026-04-16T23:00:14.801Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/153738498727/sites/smart-traffics-management/versions/685ddbb2a9505672:populateFiles [none]
+[debug] [2026-04-16T23:00:14.801Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/153738498727/sites/smart-traffics-management/versions/685ddbb2a9505672:populateFiles {"files":{"/icons.svg":"a71fc7c82918feffdb1e7e59f1b494531849b1025cedc75bc6c0dfa2a941d54d","/favicon.svg":"44fea64ea0b4986cf22dbc28741fe402f021baf13dbd2cc8ce6aa04b24300573","/index.html":"d025ff86598124ec7ee746cba970b129e6d6d06367cdb667d251fd3c7c76d6db","/assets/Signals-09rgwOP9.js":"594647fbf58289ed2291d27101955a31f88cead16da3af144b33bc769d200a68","/assets/react-dom-Da7qOyYw.js":"6b8cd0df2b97f8c3b024c80455790a2239cdc21e4db5591ad8164c9026f1fa0e","/assets/Navbar-BDlNuOhJ.js":"d20a0bc3f6f0848072047ff685ebfcc3a776339db561f699f3fa94630e0f855a","/assets/index-BXIHHjm3.css":"ce009429602520e45e1eb8073416838772974173cf254e3aca80b085b4508d4f","/assets/Emergency-B2Zxkdtz.js":"d34ad2d29b4289dde759f17802af06c3d92f58b1edb3bf519fd426ed0de43392","/assets/Dashboard-DnoCmZ84.js":"3216583bfb0fbdcc2573136f2294d12dc82a18e3351f1bcd3e7bae793bb92833","/assets/Admin-DG77Dg43.js":"e0c790f21cb2bd45a309786b9f064710fdcb82ce5e7c42a24ba32822d593e21a","/assets/systemContextShared-73LD7MoO.js":"3f4e9c3baf93f3c62a50d753207cdda44d1f527feb016f0b9e3b7c91ca8077e6","/assets/index-Di7jf-MV.js":"026705bddf32a5777de1832c2736d89256738d37e722203f6b324e2494412762","/assets/TrafficMapPage-DWXFQ2pX.js":"343cf36b4cc5cbe99fe4dd47f4c5c2187239e9b2665e3e3bd422af95128eac7e","/assets/Analytics-QmG52Jwa.js":"11b2fcca403cd8e395fea6901abfd89c9710bf419fbbbf7f8ff1940fe0b79e5a"}}
+[debug] [2026-04-16T23:00:15.533Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/153738498727/sites/smart-traffics-management/versions/685ddbb2a9505672:populateFiles 200
+[debug] [2026-04-16T23:00:15.534Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/153738498727/sites/smart-traffics-management/versions/685ddbb2a9505672:populateFiles {"uploadRequiredHashes":["e0c790f21cb2bd45a309786b9f064710fdcb82ce5e7c42a24ba32822d593e21a","594647fbf58289ed2291d27101955a31f88cead16da3af144b33bc769d200a68","026705bddf32a5777de1832c2736d89256738d37e722203f6b324e2494412762","3216583bfb0fbdcc2573136f2294d12dc82a18e3351f1bcd3e7bae793bb92833","d20a0bc3f6f0848072047ff685ebfcc3a776339db561f699f3fa94630e0f855a","343cf36b4cc5cbe99fe4dd47f4c5c2187239e9b2665e3e3bd422af95128eac7e","11b2fcca403cd8e395fea6901abfd89c9710bf419fbbbf7f8ff1940fe0b79e5a","d025ff86598124ec7ee746cba970b129e6d6d06367cdb667d251fd3c7c76d6db","d34ad2d29b4289dde759f17802af06c3d92f58b1edb3bf519fd426ed0de43392"],"uploadUrl":"https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/685ddbb2a9505672/files"}
+[debug] [2026-04-16T23:00:15.540Z] Checked if tokens are valid: true, expires at: 1776383193232
+[debug] [2026-04-16T23:00:15.540Z] Checked if tokens are valid: true, expires at: 1776383193232
+[debug] [2026-04-16T23:00:15.546Z] Checked if tokens are valid: true, expires at: 1776383193232
+[debug] [2026-04-16T23:00:15.547Z] Checked if tokens are valid: true, expires at: 1776383193232
+[debug] [2026-04-16T23:00:15.550Z] Checked if tokens are valid: true, expires at: 1776383193232
+[debug] [2026-04-16T23:00:15.553Z] Checked if tokens are valid: true, expires at: 1776383193232
+[debug] [2026-04-16T23:00:15.554Z] Checked if tokens are valid: true, expires at: 1776383193232
+[debug] [2026-04-16T23:00:15.560Z] Checked if tokens are valid: true, expires at: 1776383193232
+[debug] [2026-04-16T23:00:15.561Z] Checked if tokens are valid: true, expires at: 1776383193232
+[debug] [2026-04-16T23:00:15.564Z] Checked if tokens are valid: true, expires at: 1776383193232
+[debug] [2026-04-16T23:00:15.567Z] Checked if tokens are valid: true, expires at: 1776383193232
+[debug] [2026-04-16T23:00:15.568Z] Checked if tokens are valid: true, expires at: 1776383193232
+[debug] [2026-04-16T23:00:15.575Z] Checked if tokens are valid: true, expires at: 1776383193232
+[debug] [2026-04-16T23:00:15.575Z] Checked if tokens are valid: true, expires at: 1776383193232
+[debug] [2026-04-16T23:00:15.579Z] Checked if tokens are valid: true, expires at: 1776383193232
+[debug] [2026-04-16T23:00:15.580Z] Checked if tokens are valid: true, expires at: 1776383193232
+[debug] [2026-04-16T23:00:15.581Z] Checked if tokens are valid: true, expires at: 1776383193232
+[debug] [2026-04-16T23:00:15.582Z] Checked if tokens are valid: true, expires at: 1776383193232
+[debug] [2026-04-16T23:00:15.583Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/685ddbb2a9505672/files/e0c790f21cb2bd45a309786b9f064710fdcb82ce5e7c42a24ba32822d593e21a [none]
+[debug] [2026-04-16T23:00:15.700Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/685ddbb2a9505672/files/e0c790f21cb2bd45a309786b9f064710fdcb82ce5e7c42a24ba32822d593e21a [stream]
+[debug] [2026-04-16T23:00:15.748Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/685ddbb2a9505672/files/594647fbf58289ed2291d27101955a31f88cead16da3af144b33bc769d200a68 [none]
+[debug] [2026-04-16T23:00:15.749Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/685ddbb2a9505672/files/594647fbf58289ed2291d27101955a31f88cead16da3af144b33bc769d200a68 [stream]
+[debug] [2026-04-16T23:00:15.755Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/685ddbb2a9505672/files/026705bddf32a5777de1832c2736d89256738d37e722203f6b324e2494412762 [none]
+[debug] [2026-04-16T23:00:15.755Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/685ddbb2a9505672/files/026705bddf32a5777de1832c2736d89256738d37e722203f6b324e2494412762 [stream]
+[debug] [2026-04-16T23:00:15.774Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/685ddbb2a9505672/files/3216583bfb0fbdcc2573136f2294d12dc82a18e3351f1bcd3e7bae793bb92833 [none]
+[debug] [2026-04-16T23:00:15.774Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/685ddbb2a9505672/files/3216583bfb0fbdcc2573136f2294d12dc82a18e3351f1bcd3e7bae793bb92833 [stream]
+[debug] [2026-04-16T23:00:15.777Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/685ddbb2a9505672/files/d20a0bc3f6f0848072047ff685ebfcc3a776339db561f699f3fa94630e0f855a [none]
+[debug] [2026-04-16T23:00:15.777Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/685ddbb2a9505672/files/d20a0bc3f6f0848072047ff685ebfcc3a776339db561f699f3fa94630e0f855a [stream]
+[debug] [2026-04-16T23:00:15.780Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/685ddbb2a9505672/files/343cf36b4cc5cbe99fe4dd47f4c5c2187239e9b2665e3e3bd422af95128eac7e [none]
+[debug] [2026-04-16T23:00:15.781Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/685ddbb2a9505672/files/343cf36b4cc5cbe99fe4dd47f4c5c2187239e9b2665e3e3bd422af95128eac7e [stream]
+[debug] [2026-04-16T23:00:15.783Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/685ddbb2a9505672/files/11b2fcca403cd8e395fea6901abfd89c9710bf419fbbbf7f8ff1940fe0b79e5a [none]
+[debug] [2026-04-16T23:00:15.783Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/685ddbb2a9505672/files/11b2fcca403cd8e395fea6901abfd89c9710bf419fbbbf7f8ff1940fe0b79e5a [stream]
+[debug] [2026-04-16T23:00:15.786Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/685ddbb2a9505672/files/d025ff86598124ec7ee746cba970b129e6d6d06367cdb667d251fd3c7c76d6db [none]
+[debug] [2026-04-16T23:00:15.786Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/685ddbb2a9505672/files/d025ff86598124ec7ee746cba970b129e6d6d06367cdb667d251fd3c7c76d6db [stream]
+[debug] [2026-04-16T23:00:15.788Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/685ddbb2a9505672/files/d34ad2d29b4289dde759f17802af06c3d92f58b1edb3bf519fd426ed0de43392 [none]
+[debug] [2026-04-16T23:00:15.788Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/685ddbb2a9505672/files/d34ad2d29b4289dde759f17802af06c3d92f58b1edb3bf519fd426ed0de43392 [stream]
+[debug] [2026-04-16T23:00:15.797Z] [hosting][populate queue][FINAL] {"max":788,"min":788,"avg":788,"active":0,"complete":1,"success":1,"errored":0,"retried":0,"total":1,"elapsed":1002}
+[debug] [2026-04-16T23:00:15.797Z] [hosting] uploads queued: 9
+[info] i  hosting: uploading new files [0/9] (0%) 
+[debug] [2026-04-16T23:00:17.653Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/685ddbb2a9505672/files/594647fbf58289ed2291d27101955a31f88cead16da3af144b33bc769d200a68 200
+[debug] [2026-04-16T23:00:17.654Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/685ddbb2a9505672/files/594647fbf58289ed2291d27101955a31f88cead16da3af144b33bc769d200a68 [stream]
+[debug] [2026-04-16T23:00:17.705Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/685ddbb2a9505672/files/d34ad2d29b4289dde759f17802af06c3d92f58b1edb3bf519fd426ed0de43392 200
+[debug] [2026-04-16T23:00:17.706Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/685ddbb2a9505672/files/d34ad2d29b4289dde759f17802af06c3d92f58b1edb3bf519fd426ed0de43392 [stream]
+[debug] [2026-04-16T23:00:17.732Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/685ddbb2a9505672/files/d025ff86598124ec7ee746cba970b129e6d6d06367cdb667d251fd3c7c76d6db 200
+[debug] [2026-04-16T23:00:17.733Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/685ddbb2a9505672/files/d025ff86598124ec7ee746cba970b129e6d6d06367cdb667d251fd3c7c76d6db [stream]
+[debug] [2026-04-16T23:00:17.876Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/685ddbb2a9505672/files/026705bddf32a5777de1832c2736d89256738d37e722203f6b324e2494412762 200
+[debug] [2026-04-16T23:00:17.877Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/685ddbb2a9505672/files/026705bddf32a5777de1832c2736d89256738d37e722203f6b324e2494412762 [stream]
+[debug] [2026-04-16T23:00:18.074Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/685ddbb2a9505672/files/e0c790f21cb2bd45a309786b9f064710fdcb82ce5e7c42a24ba32822d593e21a 200
+[debug] [2026-04-16T23:00:18.075Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/685ddbb2a9505672/files/e0c790f21cb2bd45a309786b9f064710fdcb82ce5e7c42a24ba32822d593e21a [stream]
+[debug] [2026-04-16T23:00:18.225Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/685ddbb2a9505672/files/343cf36b4cc5cbe99fe4dd47f4c5c2187239e9b2665e3e3bd422af95128eac7e 200
+[debug] [2026-04-16T23:00:18.226Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/685ddbb2a9505672/files/343cf36b4cc5cbe99fe4dd47f4c5c2187239e9b2665e3e3bd422af95128eac7e [stream]
+[debug] [2026-04-16T23:00:18.302Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/685ddbb2a9505672/files/d20a0bc3f6f0848072047ff685ebfcc3a776339db561f699f3fa94630e0f855a 200
+[debug] [2026-04-16T23:00:18.303Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/685ddbb2a9505672/files/d20a0bc3f6f0848072047ff685ebfcc3a776339db561f699f3fa94630e0f855a [stream]
+[debug] [2026-04-16T23:00:18.376Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/685ddbb2a9505672/files/11b2fcca403cd8e395fea6901abfd89c9710bf419fbbbf7f8ff1940fe0b79e5a 200
+[debug] [2026-04-16T23:00:18.377Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/685ddbb2a9505672/files/11b2fcca403cd8e395fea6901abfd89c9710bf419fbbbf7f8ff1940fe0b79e5a [stream]
+[info] i  hosting: uploading new files [8/9] (88%) 
+[debug] [2026-04-16T23:00:18.750Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/685ddbb2a9505672/files/3216583bfb0fbdcc2573136f2294d12dc82a18e3351f1bcd3e7bae793bb92833 200
+[debug] [2026-04-16T23:00:18.752Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/685ddbb2a9505672/files/3216583bfb0fbdcc2573136f2294d12dc82a18e3351f1bcd3e7bae793bb92833 [stream]
+[debug] [2026-04-16T23:00:18.753Z] [hosting][upload queue][FINAL] {"max":3200,"min":2112,"avg":2519,"active":0,"complete":9,"success":9,"errored":0,"retried":0,"total":9,"elapsed":3217}
+[info] i  hosting: upload complete 
+[info] +  hosting[smart-traffics-management]: file upload complete 
+[debug] [2026-04-16T23:00:18.755Z] [hosting] deploy completed after 4056ms
+[debug] [2026-04-16T23:00:18.756Z] [
+  {
+    "config": {
+      "public": "dist",
+      "ignore": [
+        "firebase.json",
+        "**/.*",
+        "**/node_modules/**"
+      ],
+      "rewrites": [
+        {
+          "source": "**",
+          "destination": "/index.html"
+        }
+      ],
+      "site": "smart-traffics-management"
+    },
+    "version": "projects/153738498727/sites/smart-traffics-management/versions/685ddbb2a9505672"
+  }
+]
+[info] i  hosting[smart-traffics-management]: finalizing version... 
+[debug] [2026-04-16T23:00:18.762Z] Checked if tokens are valid: true, expires at: 1776383193232
+[debug] [2026-04-16T23:00:18.762Z] Checked if tokens are valid: true, expires at: 1776383193232
+[debug] [2026-04-16T23:00:18.763Z] >>> [apiv2][query] PATCH https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/smart-traffics-management/versions/685ddbb2a9505672 updateMask=status%2Cconfig
+[debug] [2026-04-16T23:00:18.763Z] >>> [apiv2][body] PATCH https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/smart-traffics-management/versions/685ddbb2a9505672 {"status":"FINALIZED","config":{"rewrites":[{"glob":"**","path":"/index.html"}]}}
+[debug] [2026-04-16T23:00:19.560Z] <<< [apiv2][status] PATCH https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/smart-traffics-management/versions/685ddbb2a9505672 200
+[debug] [2026-04-16T23:00:19.560Z] <<< [apiv2][body] PATCH https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/smart-traffics-management/versions/685ddbb2a9505672 {"name":"projects/153738498727/sites/smart-traffics-management/versions/685ddbb2a9505672","status":"FINALIZED","config":{"rewrites":[{"glob":"**","path":"/index.html"}]},"labels":{"deployment-tool":"cli-firebase"},"createTime":"2026-04-16T23:00:13.637500Z","createUser":{"email":"ekhandevarsha361@gmail.com"},"finalizeTime":"2026-04-16T23:00:18.988106Z","finalizeUser":{"email":"ekhandevarsha361@gmail.com"}}
+[debug] [2026-04-16T23:00:19.560Z] [hosting] finalized version for smart-traffics-management:[object Object]
+[info] +  hosting[smart-traffics-management]: version finalized 
+[info] i  hosting[smart-traffics-management]: releasing new version... 
+[debug] [2026-04-16T23:00:19.561Z] Checked if tokens are valid: true, expires at: 1776383193232
+[debug] [2026-04-16T23:00:19.561Z] Checked if tokens are valid: true, expires at: 1776383193232
+[debug] [2026-04-16T23:00:19.561Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/smart-traffics-management/channels/live/releases versionName=projects%2F153738498727%2Fsites%2Fsmart-traffics-management%2Fversions%2F685ddbb2a9505672
+[debug] [2026-04-16T23:00:19.561Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/smart-traffics-management/channels/live/releases {}
+[debug] [2026-04-16T23:00:20.374Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/smart-traffics-management/channels/live/releases 200
+[debug] [2026-04-16T23:00:20.374Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/smart-traffics-management/channels/live/releases {"name":"projects/153738498727/sites/smart-traffics-management/channels/live/releases/1776380419113000","version":{"name":"projects/153738498727/sites/smart-traffics-management/versions/685ddbb2a9505672","status":"FINALIZED","config":{"rewrites":[{"glob":"**","path":"/index.html"}]},"labels":{"deployment-tool":"cli-firebase"},"createTime":"2026-04-16T23:00:13.637500Z","createUser":{"email":"ekhandevarsha361@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocK61JPN5YGUM379hYx8kFzNqd8Kh5rjWutH4oykOGk5DUVmkA=mo"},"finalizeTime":"2026-04-16T23:00:18.988106Z","finalizeUser":{"email":"ekhandevarsha361@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocK61JPN5YGUM379hYx8kFzNqd8Kh5rjWutH4oykOGk5DUVmkA=mo"}},"type":"DEPLOY","releaseTime":"2026-04-16T23:00:19.113Z","releaseUser":{"email":"ekhandevarsha361@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocK61JPN5YGUM379hYx8kFzNqd8Kh5rjWutH4oykOGk5DUVmkA=mo"}}
+[debug] [2026-04-16T23:00:20.374Z] [hosting] release: {"name":"projects/153738498727/sites/smart-traffics-management/channels/live/releases/1776380419113000","version":{"name":"projects/153738498727/sites/smart-traffics-management/versions/685ddbb2a9505672","status":"FINALIZED","config":{"rewrites":[{"glob":"**","path":"/index.html"}]},"labels":{"deployment-tool":"cli-firebase"},"createTime":"2026-04-16T23:00:13.637500Z","createUser":{"email":"ekhandevarsha361@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocK61JPN5YGUM379hYx8kFzNqd8Kh5rjWutH4oykOGk5DUVmkA=mo"},"finalizeTime":"2026-04-16T23:00:18.988106Z","finalizeUser":{"email":"ekhandevarsha361@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocK61JPN5YGUM379hYx8kFzNqd8Kh5rjWutH4oykOGk5DUVmkA=mo"}},"type":"DEPLOY","releaseTime":"2026-04-16T23:00:19.113Z","releaseUser":{"email":"ekhandevarsha361@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocK61JPN5YGUM379hYx8kFzNqd8Kh5rjWutH4oykOGk5DUVmkA=mo"}}
+[info] +  hosting[smart-traffics-management]: release complete 
+[info] 
+[info] +  Deploy complete! 
+[info] 
+[info] Project Console: https://console.firebase.google.com/project/smart-traffics-management/overview
+[info] Hosting URL: https://smart-traffics-management.web.app
+[debug] [2026-04-16T23:14:57.258Z] ----------------------------------------------------------------------
+[debug] [2026-04-16T23:14:57.260Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\sagar\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js deploy --only hosting --project smart-traffics-management
+[debug] [2026-04-16T23:14:57.260Z] CLI Version:   15.15.0
+[debug] [2026-04-16T23:14:57.260Z] Platform:      win32
+[debug] [2026-04-16T23:14:57.260Z] Node Version:  v24.15.0
+[debug] [2026-04-16T23:14:57.261Z] Time:          Fri Apr 17 2026 04:44:57 GMT+0530 (India Standard Time)
+[debug] [2026-04-16T23:14:57.261Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-04-16T23:15:00.309Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-04-16T23:15:00.310Z] > authorizing via signed-in user (ekhandevarsha361@gmail.com)
+[debug] [2026-04-16T23:15:00.310Z] [iam] checking project smart-traffics-management for permissions ["firebase.projects.get","firebasehosting.sites.update"]
+[debug] [2026-04-16T23:15:00.312Z] Checked if tokens are valid: true, expires at: 1776383193232
+[debug] [2026-04-16T23:15:00.312Z] Checked if tokens are valid: true, expires at: 1776383193232
+[debug] [2026-04-16T23:15:00.314Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/smart-traffics-management:testIamPermissions [none]
+[debug] [2026-04-16T23:15:00.314Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/smart-traffics-management:testIamPermissions  x-goog-user-project=smart-traffics-management
+[debug] [2026-04-16T23:15:00.314Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/smart-traffics-management:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2026-04-16T23:15:02.035Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/smart-traffics-management:testIamPermissions 200
+[debug] [2026-04-16T23:15:02.035Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/smart-traffics-management:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2026-04-16T23:15:02.036Z] Checked if tokens are valid: true, expires at: 1776383193232
+[debug] [2026-04-16T23:15:02.036Z] Checked if tokens are valid: true, expires at: 1776383193232
+[debug] [2026-04-16T23:15:02.037Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/smart-traffics-management [none]
+[debug] [2026-04-16T23:15:02.834Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/smart-traffics-management 200
+[debug] [2026-04-16T23:15:02.834Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/smart-traffics-management {"projectId":"smart-traffics-management","projectNumber":"153738498727","displayName":"TrafficManagement","name":"projects/smart-traffics-management","resources":{"hostingSite":"smart-traffics-management"},"state":"ACTIVE","etag":"1_368171f5-e44b-47db-bf32-6139017d4cde"}
+[info] 
+[info] === Deploying to 'smart-traffics-management'...
+[info] 
+[info] i  deploying hosting 
+[debug] [2026-04-16T23:15:02.840Z] Checked if tokens are valid: true, expires at: 1776383193232
+[debug] [2026-04-16T23:15:02.840Z] Checked if tokens are valid: true, expires at: 1776383193232
+[debug] [2026-04-16T23:15:02.840Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/smart-traffics-management/versions [none]
+[debug] [2026-04-16T23:15:02.840Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/smart-traffics-management/versions {"status":"CREATED","labels":{"deployment-tool":"cli-firebase"}}
+[debug] [2026-04-16T23:15:04.606Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/smart-traffics-management/versions 200
+[debug] [2026-04-16T23:15:04.606Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/smart-traffics-management/versions {"name":"projects/153738498727/sites/smart-traffics-management/versions/4de80fe8b02f0fd0","status":"CREATED","config":{},"labels":{"deployment-tool":"cli-firebase"}}
+[info] i  hosting[smart-traffics-management]: beginning deploy... 
+[info] i  hosting[smart-traffics-management]: found 14 files in dist 
+[debug] [2026-04-16T23:15:04.619Z] [hosting] uploading with 200 concurrency
+[debug] [2026-04-16T23:15:04.644Z] Checked if tokens are valid: true, expires at: 1776383193232
+[debug] [2026-04-16T23:15:04.644Z] Checked if tokens are valid: true, expires at: 1776383193232
+[debug] [2026-04-16T23:15:04.646Z] [hosting] hash cache [ZGlzdA] stored for 14 files
+[debug] [2026-04-16T23:15:04.646Z] [hosting][hash queue][FINAL] {"max":19,"min":3,"avg":9.285714285714286,"active":0,"complete":14,"success":14,"errored":0,"retried":0,"total":14,"elapsed":24}
+[debug] [2026-04-16T23:15:04.647Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/153738498727/sites/smart-traffics-management/versions/4de80fe8b02f0fd0:populateFiles [none]
+[debug] [2026-04-16T23:15:04.647Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/153738498727/sites/smart-traffics-management/versions/4de80fe8b02f0fd0:populateFiles {"files":{"/icons.svg":"a71fc7c82918feffdb1e7e59f1b494531849b1025cedc75bc6c0dfa2a941d54d","/favicon.svg":"44fea64ea0b4986cf22dbc28741fe402f021baf13dbd2cc8ce6aa04b24300573","/index.html":"cb8e94fc0afc092461be785aaaaefeecafc460cdd4f4aa349014f8903d625b8d","/assets/Signals-yF7avyIr.js":"be16b99e619e4119207d50b3bd9b312eee1058ee5169acd6288e6defccdc7cf2","/assets/react-dom-Da7qOyYw.js":"6b8cd0df2b97f8c3b024c80455790a2239cdc21e4db5591ad8164c9026f1fa0e","/assets/index-zFDnlISP.css":"d23152f3504dc8ce9f911df5a4d00c592e6daee133358bca444224704feffdb3","/assets/Emergency-gRyelNAb.js":"b7ae56b60c421680971d4b6cc1bc776a3218aa020878ae5a8ac4e2116957d1cb","/assets/AppShell-D-8Bn6DV.js":"3793fbe9ed44f8c337558256b5015a4a901571faea3ee283599e2796719c3dbf","/assets/Dashboard-OUACuV1Y.js":"2014c32bca69fa028b094689408f0ba6ef8805b357e7d8e03e6eb105d7e60399","/assets/Admin-C7jUvCie.js":"9178d11134ae2596b732b6ef31cdd73164248b504ded6b293233a96f95907967","/assets/systemContextShared-73LD7MoO.js":"3f4e9c3baf93f3c62a50d753207cdda44d1f527feb016f0b9e3b7c91ca8077e6","/assets/index-CmJT6M57.js":"407560854a381d3c1f13939ece7cb0092a0cc9ddf5de0e51525a75b605060472","/assets/TrafficMapPage-B96cnKUp.js":"439d426858940b029ba02df2841c0eed5bbec307ec0259d22cf4841805d4424f","/assets/Analytics-_GRHwszH.js":"c0a1b96bdee8ff05aa7d6e6869a7c9edad3bfe017345b07d1888bcf280ea209b"}}
+[debug] [2026-04-16T23:15:05.538Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/153738498727/sites/smart-traffics-management/versions/4de80fe8b02f0fd0:populateFiles 200
+[debug] [2026-04-16T23:15:05.538Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/153738498727/sites/smart-traffics-management/versions/4de80fe8b02f0fd0:populateFiles {"uploadRequiredHashes":["439d426858940b029ba02df2841c0eed5bbec307ec0259d22cf4841805d4424f","c0a1b96bdee8ff05aa7d6e6869a7c9edad3bfe017345b07d1888bcf280ea209b","cb8e94fc0afc092461be785aaaaefeecafc460cdd4f4aa349014f8903d625b8d","2014c32bca69fa028b094689408f0ba6ef8805b357e7d8e03e6eb105d7e60399","407560854a381d3c1f13939ece7cb0092a0cc9ddf5de0e51525a75b605060472","be16b99e619e4119207d50b3bd9b312eee1058ee5169acd6288e6defccdc7cf2","3793fbe9ed44f8c337558256b5015a4a901571faea3ee283599e2796719c3dbf","d23152f3504dc8ce9f911df5a4d00c592e6daee133358bca444224704feffdb3","b7ae56b60c421680971d4b6cc1bc776a3218aa020878ae5a8ac4e2116957d1cb","9178d11134ae2596b732b6ef31cdd73164248b504ded6b293233a96f95907967"],"uploadUrl":"https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/4de80fe8b02f0fd0/files"}
+[debug] [2026-04-16T23:15:05.539Z] Checked if tokens are valid: true, expires at: 1776383193232
+[debug] [2026-04-16T23:15:05.539Z] Checked if tokens are valid: true, expires at: 1776383193232
+[debug] [2026-04-16T23:15:05.539Z] Checked if tokens are valid: true, expires at: 1776383193232
+[debug] [2026-04-16T23:15:05.539Z] Checked if tokens are valid: true, expires at: 1776383193232
+[debug] [2026-04-16T23:15:05.540Z] Checked if tokens are valid: true, expires at: 1776383193232
+[debug] [2026-04-16T23:15:05.540Z] Checked if tokens are valid: true, expires at: 1776383193232
+[debug] [2026-04-16T23:15:05.540Z] Checked if tokens are valid: true, expires at: 1776383193232
+[debug] [2026-04-16T23:15:05.540Z] Checked if tokens are valid: true, expires at: 1776383193232
+[debug] [2026-04-16T23:15:05.540Z] Checked if tokens are valid: true, expires at: 1776383193232
+[debug] [2026-04-16T23:15:05.541Z] Checked if tokens are valid: true, expires at: 1776383193232
+[debug] [2026-04-16T23:15:05.541Z] Checked if tokens are valid: true, expires at: 1776383193232
+[debug] [2026-04-16T23:15:05.541Z] Checked if tokens are valid: true, expires at: 1776383193232
+[debug] [2026-04-16T23:15:05.541Z] Checked if tokens are valid: true, expires at: 1776383193232
+[debug] [2026-04-16T23:15:05.541Z] Checked if tokens are valid: true, expires at: 1776383193232
+[debug] [2026-04-16T23:15:05.542Z] Checked if tokens are valid: true, expires at: 1776383193232
+[debug] [2026-04-16T23:15:05.542Z] Checked if tokens are valid: true, expires at: 1776383193232
+[debug] [2026-04-16T23:15:05.542Z] Checked if tokens are valid: true, expires at: 1776383193232
+[debug] [2026-04-16T23:15:05.542Z] Checked if tokens are valid: true, expires at: 1776383193232
+[debug] [2026-04-16T23:15:05.543Z] Checked if tokens are valid: true, expires at: 1776383193232
+[debug] [2026-04-16T23:15:05.543Z] Checked if tokens are valid: true, expires at: 1776383193232
+[debug] [2026-04-16T23:15:05.543Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/4de80fe8b02f0fd0/files/439d426858940b029ba02df2841c0eed5bbec307ec0259d22cf4841805d4424f [none]
+[debug] [2026-04-16T23:15:05.543Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/4de80fe8b02f0fd0/files/439d426858940b029ba02df2841c0eed5bbec307ec0259d22cf4841805d4424f [stream]
+[debug] [2026-04-16T23:15:05.545Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/4de80fe8b02f0fd0/files/c0a1b96bdee8ff05aa7d6e6869a7c9edad3bfe017345b07d1888bcf280ea209b [none]
+[debug] [2026-04-16T23:15:05.545Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/4de80fe8b02f0fd0/files/c0a1b96bdee8ff05aa7d6e6869a7c9edad3bfe017345b07d1888bcf280ea209b [stream]
+[debug] [2026-04-16T23:15:05.547Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/4de80fe8b02f0fd0/files/cb8e94fc0afc092461be785aaaaefeecafc460cdd4f4aa349014f8903d625b8d [none]
+[debug] [2026-04-16T23:15:05.547Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/4de80fe8b02f0fd0/files/cb8e94fc0afc092461be785aaaaefeecafc460cdd4f4aa349014f8903d625b8d [stream]
+[debug] [2026-04-16T23:15:05.548Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/4de80fe8b02f0fd0/files/2014c32bca69fa028b094689408f0ba6ef8805b357e7d8e03e6eb105d7e60399 [none]
+[debug] [2026-04-16T23:15:05.548Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/4de80fe8b02f0fd0/files/2014c32bca69fa028b094689408f0ba6ef8805b357e7d8e03e6eb105d7e60399 [stream]
+[debug] [2026-04-16T23:15:05.550Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/4de80fe8b02f0fd0/files/407560854a381d3c1f13939ece7cb0092a0cc9ddf5de0e51525a75b605060472 [none]
+[debug] [2026-04-16T23:15:05.550Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/4de80fe8b02f0fd0/files/407560854a381d3c1f13939ece7cb0092a0cc9ddf5de0e51525a75b605060472 [stream]
+[debug] [2026-04-16T23:15:05.552Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/4de80fe8b02f0fd0/files/be16b99e619e4119207d50b3bd9b312eee1058ee5169acd6288e6defccdc7cf2 [none]
+[debug] [2026-04-16T23:15:05.552Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/4de80fe8b02f0fd0/files/be16b99e619e4119207d50b3bd9b312eee1058ee5169acd6288e6defccdc7cf2 [stream]
+[debug] [2026-04-16T23:15:05.554Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/4de80fe8b02f0fd0/files/3793fbe9ed44f8c337558256b5015a4a901571faea3ee283599e2796719c3dbf [none]
+[debug] [2026-04-16T23:15:05.554Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/4de80fe8b02f0fd0/files/3793fbe9ed44f8c337558256b5015a4a901571faea3ee283599e2796719c3dbf [stream]
+[debug] [2026-04-16T23:15:05.555Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/4de80fe8b02f0fd0/files/d23152f3504dc8ce9f911df5a4d00c592e6daee133358bca444224704feffdb3 [none]
+[debug] [2026-04-16T23:15:05.555Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/4de80fe8b02f0fd0/files/d23152f3504dc8ce9f911df5a4d00c592e6daee133358bca444224704feffdb3 [stream]
+[debug] [2026-04-16T23:15:05.557Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/4de80fe8b02f0fd0/files/b7ae56b60c421680971d4b6cc1bc776a3218aa020878ae5a8ac4e2116957d1cb [none]
+[debug] [2026-04-16T23:15:05.557Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/4de80fe8b02f0fd0/files/b7ae56b60c421680971d4b6cc1bc776a3218aa020878ae5a8ac4e2116957d1cb [stream]
+[debug] [2026-04-16T23:15:05.558Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/4de80fe8b02f0fd0/files/9178d11134ae2596b732b6ef31cdd73164248b504ded6b293233a96f95907967 [none]
+[debug] [2026-04-16T23:15:05.558Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/4de80fe8b02f0fd0/files/9178d11134ae2596b732b6ef31cdd73164248b504ded6b293233a96f95907967 [stream]
+[debug] [2026-04-16T23:15:05.559Z] [hosting][populate queue][FINAL] {"max":899,"min":899,"avg":899,"active":0,"complete":1,"success":1,"errored":0,"retried":0,"total":1,"elapsed":915}
+[debug] [2026-04-16T23:15:05.560Z] [hosting] uploads queued: 10
+[info] i  hosting: uploading new files [0/10] (0%) 
+[debug] [2026-04-16T23:15:07.280Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/4de80fe8b02f0fd0/files/2014c32bca69fa028b094689408f0ba6ef8805b357e7d8e03e6eb105d7e60399 200
+[debug] [2026-04-16T23:15:07.280Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/4de80fe8b02f0fd0/files/2014c32bca69fa028b094689408f0ba6ef8805b357e7d8e03e6eb105d7e60399 [stream]
+[debug] [2026-04-16T23:15:07.300Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/4de80fe8b02f0fd0/files/9178d11134ae2596b732b6ef31cdd73164248b504ded6b293233a96f95907967 200
+[debug] [2026-04-16T23:15:07.300Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/4de80fe8b02f0fd0/files/9178d11134ae2596b732b6ef31cdd73164248b504ded6b293233a96f95907967 [stream]
+[debug] [2026-04-16T23:15:07.301Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/4de80fe8b02f0fd0/files/b7ae56b60c421680971d4b6cc1bc776a3218aa020878ae5a8ac4e2116957d1cb 200
+[debug] [2026-04-16T23:15:07.301Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/4de80fe8b02f0fd0/files/b7ae56b60c421680971d4b6cc1bc776a3218aa020878ae5a8ac4e2116957d1cb [stream]
+[debug] [2026-04-16T23:15:07.332Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/4de80fe8b02f0fd0/files/be16b99e619e4119207d50b3bd9b312eee1058ee5169acd6288e6defccdc7cf2 200
+[debug] [2026-04-16T23:15:07.333Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/4de80fe8b02f0fd0/files/be16b99e619e4119207d50b3bd9b312eee1058ee5169acd6288e6defccdc7cf2 [stream]
+[debug] [2026-04-16T23:15:07.576Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/4de80fe8b02f0fd0/files/c0a1b96bdee8ff05aa7d6e6869a7c9edad3bfe017345b07d1888bcf280ea209b 200
+[debug] [2026-04-16T23:15:07.577Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/4de80fe8b02f0fd0/files/c0a1b96bdee8ff05aa7d6e6869a7c9edad3bfe017345b07d1888bcf280ea209b [stream]
+[debug] [2026-04-16T23:15:07.584Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/4de80fe8b02f0fd0/files/3793fbe9ed44f8c337558256b5015a4a901571faea3ee283599e2796719c3dbf 200
+[debug] [2026-04-16T23:15:07.584Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/4de80fe8b02f0fd0/files/3793fbe9ed44f8c337558256b5015a4a901571faea3ee283599e2796719c3dbf [stream]
+[debug] [2026-04-16T23:15:07.608Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/4de80fe8b02f0fd0/files/407560854a381d3c1f13939ece7cb0092a0cc9ddf5de0e51525a75b605060472 200
+[debug] [2026-04-16T23:15:07.608Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/4de80fe8b02f0fd0/files/407560854a381d3c1f13939ece7cb0092a0cc9ddf5de0e51525a75b605060472 [stream]
+[debug] [2026-04-16T23:15:07.727Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/4de80fe8b02f0fd0/files/d23152f3504dc8ce9f911df5a4d00c592e6daee133358bca444224704feffdb3 200
+[debug] [2026-04-16T23:15:07.727Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/4de80fe8b02f0fd0/files/d23152f3504dc8ce9f911df5a4d00c592e6daee133358bca444224704feffdb3 [stream]
+[debug] [2026-04-16T23:15:07.878Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/4de80fe8b02f0fd0/files/cb8e94fc0afc092461be785aaaaefeecafc460cdd4f4aa349014f8903d625b8d 200
+[debug] [2026-04-16T23:15:07.878Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/4de80fe8b02f0fd0/files/cb8e94fc0afc092461be785aaaaefeecafc460cdd4f4aa349014f8903d625b8d [stream]
+[info] i  hosting: uploading new files [9/10] (90%) 
+[debug] [2026-04-16T23:15:08.638Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/4de80fe8b02f0fd0/files/439d426858940b029ba02df2841c0eed5bbec307ec0259d22cf4841805d4424f 200
+[debug] [2026-04-16T23:15:08.638Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/smart-traffics-management/versions/4de80fe8b02f0fd0/files/439d426858940b029ba02df2841c0eed5bbec307ec0259d22cf4841805d4424f [stream]
+[debug] [2026-04-16T23:15:08.639Z] [hosting][upload queue][FINAL] {"max":3100,"min":1740,"avg":2082.4,"active":0,"complete":10,"success":10,"errored":0,"retried":0,"total":10,"elapsed":3101}
+[info] i  hosting: upload complete 
+[info] +  hosting[smart-traffics-management]: file upload complete 
+[debug] [2026-04-16T23:15:08.639Z] [hosting] deploy completed after 4031ms
+[debug] [2026-04-16T23:15:08.639Z] [
+  {
+    "config": {
+      "public": "dist",
+      "ignore": [
+        "firebase.json",
+        "**/.*",
+        "**/node_modules/**"
+      ],
+      "rewrites": [
+        {
+          "source": "**",
+          "destination": "/index.html"
+        }
+      ],
+      "site": "smart-traffics-management"
+    },
+    "version": "projects/153738498727/sites/smart-traffics-management/versions/4de80fe8b02f0fd0"
+  }
+]
+[info] i  hosting[smart-traffics-management]: finalizing version... 
+[debug] [2026-04-16T23:15:08.642Z] Checked if tokens are valid: true, expires at: 1776383193232
+[debug] [2026-04-16T23:15:08.642Z] Checked if tokens are valid: true, expires at: 1776383193232
+[debug] [2026-04-16T23:15:08.642Z] >>> [apiv2][query] PATCH https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/smart-traffics-management/versions/4de80fe8b02f0fd0 updateMask=status%2Cconfig
+[debug] [2026-04-16T23:15:08.642Z] >>> [apiv2][body] PATCH https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/smart-traffics-management/versions/4de80fe8b02f0fd0 {"status":"FINALIZED","config":{"rewrites":[{"glob":"**","path":"/index.html"}]}}
+[debug] [2026-04-16T23:15:09.395Z] <<< [apiv2][status] PATCH https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/smart-traffics-management/versions/4de80fe8b02f0fd0 200
+[debug] [2026-04-16T23:15:09.396Z] <<< [apiv2][body] PATCH https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/smart-traffics-management/versions/4de80fe8b02f0fd0 {"name":"projects/153738498727/sites/smart-traffics-management/versions/4de80fe8b02f0fd0","status":"FINALIZED","config":{"rewrites":[{"glob":"**","path":"/index.html"}]},"labels":{"deployment-tool":"cli-firebase"},"createTime":"2026-04-16T23:15:03.554283Z","createUser":{"email":"ekhandevarsha361@gmail.com"},"finalizeTime":"2026-04-16T23:15:08.791344Z","finalizeUser":{"email":"ekhandevarsha361@gmail.com"}}
+[debug] [2026-04-16T23:15:09.396Z] [hosting] finalized version for smart-traffics-management:[object Object]
+[info] +  hosting[smart-traffics-management]: version finalized 
+[info] i  hosting[smart-traffics-management]: releasing new version... 
+[debug] [2026-04-16T23:15:09.397Z] Checked if tokens are valid: true, expires at: 1776383193232
+[debug] [2026-04-16T23:15:09.397Z] Checked if tokens are valid: true, expires at: 1776383193232
+[debug] [2026-04-16T23:15:09.397Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/smart-traffics-management/channels/live/releases versionName=projects%2F153738498727%2Fsites%2Fsmart-traffics-management%2Fversions%2F4de80fe8b02f0fd0
+[debug] [2026-04-16T23:15:09.398Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/smart-traffics-management/channels/live/releases {}
+[debug] [2026-04-16T23:15:10.235Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/smart-traffics-management/channels/live/releases 200
+[debug] [2026-04-16T23:15:10.235Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/smart-traffics-management/channels/live/releases {"name":"projects/153738498727/sites/smart-traffics-management/channels/live/releases/1776381308970000","version":{"name":"projects/153738498727/sites/smart-traffics-management/versions/4de80fe8b02f0fd0","status":"FINALIZED","config":{"rewrites":[{"glob":"**","path":"/index.html"}]},"labels":{"deployment-tool":"cli-firebase"},"createTime":"2026-04-16T23:15:03.554283Z","createUser":{"email":"ekhandevarsha361@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocK61JPN5YGUM379hYx8kFzNqd8Kh5rjWutH4oykOGk5DUVmkA=mo"},"finalizeTime":"2026-04-16T23:15:08.791344Z","finalizeUser":{"email":"ekhandevarsha361@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocK61JPN5YGUM379hYx8kFzNqd8Kh5rjWutH4oykOGk5DUVmkA=mo"}},"type":"DEPLOY","releaseTime":"2026-04-16T23:15:08.970Z","releaseUser":{"email":"ekhandevarsha361@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocK61JPN5YGUM379hYx8kFzNqd8Kh5rjWutH4oykOGk5DUVmkA=mo"}}
+[debug] [2026-04-16T23:15:10.236Z] [hosting] release: {"name":"projects/153738498727/sites/smart-traffics-management/channels/live/releases/1776381308970000","version":{"name":"projects/153738498727/sites/smart-traffics-management/versions/4de80fe8b02f0fd0","status":"FINALIZED","config":{"rewrites":[{"glob":"**","path":"/index.html"}]},"labels":{"deployment-tool":"cli-firebase"},"createTime":"2026-04-16T23:15:03.554283Z","createUser":{"email":"ekhandevarsha361@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocK61JPN5YGUM379hYx8kFzNqd8Kh5rjWutH4oykOGk5DUVmkA=mo"},"finalizeTime":"2026-04-16T23:15:08.791344Z","finalizeUser":{"email":"ekhandevarsha361@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocK61JPN5YGUM379hYx8kFzNqd8Kh5rjWutH4oykOGk5DUVmkA=mo"}},"type":"DEPLOY","releaseTime":"2026-04-16T23:15:08.970Z","releaseUser":{"email":"ekhandevarsha361@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocK61JPN5YGUM379hYx8kFzNqd8Kh5rjWutH4oykOGk5DUVmkA=mo"}}
+[info] +  hosting[smart-traffics-management]: release complete 
+[info] 
+[info] +  Deploy complete! 
+[info] 
+[info] Project Console: https://console.firebase.google.com/project/smart-traffics-management/overview
+[info] Hosting URL: https://smart-traffics-management.web.app
